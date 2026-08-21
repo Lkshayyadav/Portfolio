@@ -194,32 +194,60 @@ export async function fetchRepositoryStars(owner: string, repo: string): Promise
 }
 
 // Fallback data in case API fails
+export interface ProcessedContribution {
+  title: string
+  description: string
+  repository: string
+  link: string
+  date: string
+  type: "feature" | "fix" | "perf" | "docs" | "refactor" | "test" | "chore"
+  state: "open" | "closed" | "merged"
+}
+
 export const fallbackContributions: ProcessedContribution[] = [
   {
-    title: "feat(mem0): add complete mcp server with mem0 API integration",
-    description: "Added mem0 MCP integration to the Klavis AI ecosystem, contributing to tools that other developers actually use.",
-    repository: "Klavis-AI",
+    title: "feat(admin): add state/city and lead status filters with type-to-search",
+    description: "Added multi-criteria filtering and restructured analytics navigation sub-items in admin CRM dashboard.",
+    repository: "VALIDORG/VALIDD_ADMIN",
+    link: "https://github.com/VALIDORG/VALIDD_ADMIN",
+    date: "Aug 2026",
+    type: "feature",
+    state: "merged",
+  },
+  {
+    title: "feat(engine): real-time WebSocket market ticker stream with batched ingestion",
+    description: "Engineered low-latency dual-stream market price updates with 500ms in-memory batch flush.",
+    repository: "Lkshayyadav/CEX",
+    link: "https://github.com/Lkshayyadav/CEX",
+    date: "Aug 2026",
+    type: "feature",
+    state: "merged",
+  },
+  {
+    title: "feat(mcp): add complete mem0 MCP server integration to AI framework",
+    description: "Implemented custom MCP server tool bindings and persistent memory integration.",
+    repository: "Klavis-AI/klavis",
     link: "https://github.com/Klavis-AI/klavis/pull/251",
     date: "2025",
     type: "feature",
-    state: "merged"
+    state: "merged",
   },
   {
-    title: "feat: add express.js support to CLI",
-    description: "Added express.js support to the billingsdk CLI, contributing to tools that other developers actually use.",
-    repository: "dodopayments",
+    title: "feat(cli): add express.js template support to developer billing CLI",
+    description: "Added Express.js backend starter templates to developer billing SDK CLI.",
+    repository: "dodopayments/billingsdk",
     link: "https://github.com/dodopayments/billingsdk/pull/103",
     date: "2025",
     type: "feature",
-    state: "merged"
+    state: "merged",
   },
   {
-    title: "feat: interactive component playground",
-    description: "Added an interactive component playground to the Dodopayments billingsdk.",
-    repository: "dodopayments",
+    title: "feat(ui): interactive component playground with dynamic theme toggles",
+    description: "Built responsive interactive component preview suite with live prop mutation.",
+    repository: "dodopayments/billingsdk",
     link: "https://github.com/dodopayments/billingsdk/pull/96",
     date: "2025",
     type: "feature",
-    state: "merged"
-  }
+    state: "merged",
+  },
 ]

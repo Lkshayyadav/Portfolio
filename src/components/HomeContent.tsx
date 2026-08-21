@@ -15,6 +15,7 @@ import { MasonryProjectCard } from './MasonryProjectCard'
 import { faqs } from '@/data/blogs'
 import { FAQCard } from './FAQCard'
 import GitHubActivity from './GitHubActivity'
+import OpenSourceContributionsCard from './ContributionCard'
 import AboutMe from './AboutMe'
 import { PERSONAL } from '@/lib/config'
 
@@ -97,9 +98,14 @@ export default function HomeContent() {
                     <AboutMe />
                   </div>
 
-                  {/* GitHub Activity Heatmap */}
-                  <div className="px-4 mb-4 sm:mb-6">
+                  {/* GitHub Activity Heatmap & Recent Pull Requests */}
+                  <div className="px-4 mb-4 sm:mb-6 flex flex-col gap-4">
                     <GitHubActivity username={PERSONAL.githubUsername} />
+                    
+                    {/* Recent Pull Requests & Open Source Contributions */}
+                    <div className="mt-3">
+                      <OpenSourceContributionsCard />
+                    </div>
                   </div>
                 </div>
               </Reveal>

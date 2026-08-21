@@ -26,36 +26,48 @@ export default function ProfileHeader() {
             </span>
           </h1>
           <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 font-mono mt-1">
-            {PERSONAL.age}y • cs • full-stack
+            {PERSONAL.age}y • cs • full-stack & mobile engineer
           </p>
         </div>
       </div>
 
-      {/* Inline Tech Bio Paragraph with Badges & Underline (CEX removed) */}
+      {/* Inline Tech Bio Paragraph with Modern Stack Badges */}
       <div className="text-sm sm:text-base leading-relaxed text-neutral-700 dark:text-neutral-300">
         I&apos;m a{' '}
-        <span className="font-semibold underline decoration-neutral-400 underline-offset-4">
-          Full Stack Developer
+        <span className="font-semibold underline decoration-neutral-400 underline-offset-4 text-neutral-900 dark:text-neutral-100">
+          Full-Stack & Mobile App Developer
         </span>{' '}
-        building high-performance, scalable applications. I use{' '}
+        engineering high-performance, scalable platforms. I build fluid cross-platform apps with{' '}
         <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
-          <Image src="/tech-icons/react.svg" alt="React" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> React
+          <Image src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> React Native
         </span>{' '}
-        to build frontends,{' '}
+        &{' '}
         <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
-          <Image src="/tech-icons/express.svg" alt="Express" width={14} height={14} className="w-3.5 h-3.5 inline dark:invert" unoptimized /> Express
+          <Image src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width={14} height={14} className="w-3.5 h-3.5 inline dark:invert" unoptimized /> Expo
+        </span>
+        , modern web frontends using{' '}
+        <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
+          <Image src="/tech-icons/nextjs.svg" alt="Next.js" width={14} height={14} className="w-3.5 h-3.5 inline dark:invert" unoptimized /> Next.js
         </span>{' '}
-        and{' '}
+        &{' '}
+        <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
+          <Image src="/tech-icons/typescript.svg" alt="TypeScript" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> TypeScript
+        </span>
+        , real-time distributed backends with{' '}
         <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
           <Image src="/tech-icons/nodejs.svg" alt="Node.js" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> Node.js
         </span>{' '}
-        for backends, and databases like{' '}
+        &{' '}
+        <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
+          <Image src="https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg" alt="WebSockets" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> WebSockets
+        </span>
+        , and robust databases using{' '}
         <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
           <Image src="/tech-icons/postgresql.svg" alt="PostgreSQL" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> PostgreSQL
         </span>{' '}
-        and{' '}
+        &{' '}
         <span className="inline-flex items-center gap-1 font-medium bg-neutral-200/80 dark:bg-neutral-800/80 px-2 py-0.5 rounded-md text-xs sm:text-sm text-neutral-900 dark:text-neutral-100 border border-neutral-300/50 dark:border-neutral-700/50">
-          <Image src="/tech-icons/mongodb.svg" alt="MongoDB" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> MongoDB
+          <Image src="/tech-icons/redis.svg" alt="Redis" width={14} height={14} className="w-3.5 h-3.5 inline" unoptimized /> Redis
         </span>
         .
       </div>

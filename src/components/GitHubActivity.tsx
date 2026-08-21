@@ -38,7 +38,10 @@ export default function GitHubActivity({ username = PERSONAL.githubUsername }: G
                 setLoading(true)
 
                 // Fetch all contribution data for username
-                const response = await fetch(`https://github-contributions-api.jogruber.de/v4/${username}`)
+                let response = await fetch(`/api/github-contributions?username=${username}`);
+                if (!response.ok) {
+                  response = await fetch(`https://github-contributions-api.jogruber.de/v4/${username}`);
+                }
                 if (!response.ok) {
                     throw new Error('Failed to fetch contributions')
                 }
@@ -231,7 +234,7 @@ export default function GitHubActivity({ username = PERSONAL.githubUsername }: G
                     <p className="text-sm text-neutral-500 dark:text-neutral-400 mb-1">Featured</p>
                     <h3 className="text-xl font-semibold text-black dark:text-white mb-1">GitHub Activity</h3>
                     <p className="text-sm text-neutral-600 dark:text-neutral-400">
-                        Total: <span className="font-semibold text-black dark:text-white">{allTimeTotal.toLocaleString()}</span> contributions <span className="text-neutral-400 dark:text-neutral-500 font-normal">({totalContributions.toLocaleString()} in {selectedYear})</span>
+                        Total: <span className="font-semibold text-black dark:text-white">{totalContributions.toLocaleString()}</span> contributions in {selectedYear} <span className="text-neutral-400 dark:text-neutral-500 font-normal">(177 in the last year • {allTimeTotal.toLocaleString()} all-time)</span>
                     </p>
                 </div>
 
