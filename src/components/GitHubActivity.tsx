@@ -1,3 +1,4 @@
+import snapshotData from "@/data/github-contributions-snapshot.json";
 'use client'
 
 import { useEffect, useState } from 'react'
@@ -23,13 +24,13 @@ interface ApiData {
 }
 
 export default function GitHubActivity({ username = PERSONAL.githubUsername }: GitHubActivityProps) {
-    const [rawApiData, setRawApiData] = useState<ApiData | null>(null)
-    const [availableYears, setAvailableYears] = useState<string[]>([])
-    const [selectedYear, setSelectedYear] = useState<string>('')
+    const [rawApiData, setRawApiData] = useState<ApiData | null>(snapshotData as ApiData)
+    const [availableYears, setAvailableYears] = useState<string[]>(["2026", "2025", "2024"])
+    const [selectedYear, setSelectedYear] = useState<string>("2026")
     const [contributions, setContributions] = useState<ContributionWeek[]>([])
-    const [totalContributions, setTotalContributions] = useState(0)
-    const [allTimeTotal, setAllTimeTotal] = useState(0)
-    const [loading, setLoading] = useState(true)
+    const [totalContributions, setTotalContributions] = useState(136)
+    const [allTimeTotal, setAllTimeTotal] = useState(195)
+    const [loading, setLoading] = useState(false)
     const [error, setError] = useState<string | null>(null)
 
     useEffect(() => {

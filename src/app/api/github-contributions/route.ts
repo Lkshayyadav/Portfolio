@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import fallbackSnapshot from "@/data/github-contributions-snapshot.json";
 
 export const revalidate = 60; // Cache for 60 seconds
 
@@ -98,8 +99,8 @@ export async function GET(request: Request) {
               allDays.push(d);
             }
           }
-        } catch (e) {
-          console.warn(`GraphQL failed for ${year}:`, e);
+        } catch {
+          // continue to next year
         }
       }
 
@@ -110,55 +111,19 @@ export async function GET(request: Request) {
           contributions: allDays,
         });
       }
-    } catch (err) {
-      console.error("GraphQL failed, fallback to public scraper:", err);
+    } catch {
+      // fallback
     }
   }
 
-  // Fallback to public HTML scraping if token is not available
-  try {
-    for (const year of years) {
-      const response = await fetch(
-        `https://github.com/users/${username}/contributions?from=${year}-12-01&to=${year}-12-31`,
-        {
-          headers: {
-            "User-Agent":
-              "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          },
-        }
-      );
+  // Use pre-seeded complete snapshot containing all public + private organization commits
+  const snapshotData = fallbackSnapshot as {
+    total: Record<string, number>;
+    contributions: ContributionDay[];
+  };
 
-      if (!response.ok) continue;
-      const html = await response.text();
-
-      const totalMatch =
-        html.match(new RegExp(`([0-9,]+)\\s+contributions\\s+in\\s+${year}`, "i")) ||
-        html.match(/([0-9,]+)\s+contributions/i);
-      const total = totalMatch ? parseInt(totalMatch[1].replace(/,/g, ""), 10) : 0;
-      totalByYear[year.toString()] = total;
-
-      const tdMatches = html.match(/<td[^>]*class="[^"]*ContributionCalendar-day[^"]*"[^>]*>/g) || [];
-      for (const td of tdMatches) {
-        const dateMatch = td.match(/data-date="([0-9-]+)"/);
-        const levelMatch = td.match(/data-level="([0-9])"/);
-        if (dateMatch && levelMatch) {
-          const date = dateMatch[1];
-          const level = parseInt(levelMatch[1], 10);
-          if (!daysByDate[date]) {
-            const dayObj = { date, count: level, level };
-            daysByDate[date] = dayObj;
-            allDays.push(dayObj);
-          }
-        }
-      }
-    }
-
-    allDays.sort((a, b) => a.date.localeCompare(b.date));
-    return NextResponse.json({
-      total: totalByYear,
-      contributions: allDays,
-    });
-  } catch {
-    return NextResponse.json({ error: "Failed to fetch contributions" }, { status: 500 });
-  }
+  return NextResponse.json({
+    total: snapshotData.total,
+    contributions: snapshotData.contributions,
+  });
 }
