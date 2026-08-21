@@ -26,7 +26,7 @@ export default function ProfileHeader() {
             </span>
           </h1>
           <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 font-mono mt-1">
-            Dec 13, 2005 ({PERSONAL.age}y) • cs • full-stack & mobile engineer
+            {PERSONAL.age}y • cs • full-stack & mobile engineer
           </p>
         </div>
       </div>
