@@ -42,12 +42,12 @@ const GITHUB_ACHIEVEMENTS = [
 export default function OpenSourceContributionsCard() {
   const [contributions, setContributions] = useState<Contribution[]>(fallbackContributions)
   const [showAll, setShowAll] = useState(false)
-  const [loading, setLoading] = useState(true)
+  
 
   useEffect(() => {
     const loadContributions = async () => {
       try {
-        setLoading(true)
+        // loading
         const response = await fetch("/api/github-contributions?username=Lkshayyadav&limit=50")
         const data = await response.json()
         if (data.success && data.contributions && data.contributions.length > 0) {
@@ -56,7 +56,7 @@ export default function OpenSourceContributionsCard() {
       } catch (error) {
         console.error("Failed to load GitHub contributions:", error)
       } finally {
-        setLoading(false)
+        // done loading
       }
     }
 
