@@ -18,7 +18,17 @@ import {
 export const PERSONAL = {
   bio: HERO_BIO,
   name: "Lakshay Yadav",
-  age: 20,
+  birthDate: "2005-12-13",
+  get age() {
+    const birth = new Date(this.birthDate);
+    const today = new Date();
+    let age = today.getFullYear() - birth.getFullYear();
+    const m = today.getMonth() - birth.getMonth();
+    if (m < 0 || (m === 0 && today.getDate() < birth.getDate())) {
+      age--;
+    }
+    return age;
+  },
   title: "React Native & Full-Stack Developer • Backend Engineer",
   location: "Alwar, Rajasthan, India",
   email: "lakshayyadav1010@gmail.com",
