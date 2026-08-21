@@ -19,6 +19,7 @@ export const PERSONAL = {
   bio: HERO_BIO,
   name: "Lakshay Yadav",
   birthDate: "2005-12-13",
+  formattedBirthDate: "Dec 13, 2005",
   get age() {
     const birth = new Date(this.birthDate);
     const today = new Date();
