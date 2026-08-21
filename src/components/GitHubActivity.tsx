@@ -1,5 +1,6 @@
-import snapshotData from "@/data/github-contributions-snapshot.json";
 'use client'
+
+import snapshotData from "@/data/github-contributions-snapshot.json";
 
 import { useEffect, useState } from 'react'
 import { PERSONAL } from '@/lib/config'
