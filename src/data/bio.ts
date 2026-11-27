@@ -3,7 +3,7 @@
  * Updated to match current Full-Stack, Applied AI & Open Source profile
  */
 
-export const HERO_BIO = `I am a B.Tech Computer Science & Engineering student, Full-Stack & Applied AI Developer, and Open Source Contributor (18+ merged PRs) passionate about building scalable, production-ready web, mobile, and LLM-powered applications.`
+export const HERO_BIO = `Full stack developer and final-year CS student (2027) who ships TypeScript, React/Next.js, React Native, and Node.js features to live users, including LLM-powered voice search and chatbot pipelines. 18 merged open-source PRs.`
 
 export const ABOUT_BIO = `My software journey started with a deep curiosity for how complex systems operate behind the scenes. Driven by a continuous learning mindset, I love turning technical challenges into clean, resilient architectures—spanning Next.js web platforms, React Native mobile apps, Node.js/Express backends, and Applied AI pipelines with Google Gemini, ElevenLabs, and Sarvam AI.`
 

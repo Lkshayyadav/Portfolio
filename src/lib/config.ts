@@ -146,10 +146,10 @@ export const EXPERIENCE: ExperienceItem[] = [
     description:
       "Engineered production features across React Native (Expo) mobile, Next.js web, and internal CRM portals for a live fintech platform, integrating AI voice-search, LLM pipelines, and real-time analytics.",
     achievements: [
-      "Developed React Native (Expo) mobile and Next.js web features using TypeScript and Supabase across live user and admin applications.",
-      "Integrated OneSignal push notifications and deep-link navigation to power notification-driven user journeys between admin and mobile apps.",
-      "Built voice-search workflows using ElevenLabs and Sarvam AI alongside LLM-powered chatbot query pipelines in Node.js and Express.js.",
-      "Implemented PostHog event tracking, Metabase BI dashboards, and Strapi headless CMS while shipping secure JWT/RBAC REST APIs across 5+ Git repositories via CI/CD.",
+      "Built production voice-search (ElevenLabs, Sarvam AI) and LLM-powered chatbot query pipelines in Node.js/Express.js for live user-facing apps.",
+      "Shipped React Native (Expo) and Next.js features (TypeScript, Supabase) across live user and admin apps in 5+ repos via CI/CD.",
+      "Integrated OneSignal push notifications with deep links, powering notification-driven journeys between admin and mobile apps.",
+      "Implemented PostHog analytics, Metabase dashboards and Strapi CMS; shipped secure JWT/RBAC REST APIs across the platform.",
     ],
     logoUrl: "/assets/images/experience/validd.png",
   },
@@ -203,9 +203,9 @@ export const PROJECTS: Project[] = [
     id: "elevate-ai",
     title: "ElevateAI — AI-Powered Interview Preparation Platform",
     description:
-      "Built an AI-powered interview preparation platform integrating Google Gemini API to generate tailored interview questions and structured candidate feedback.",
+      "Built an AI interview-prep platform on the Google Gemini API where prompt templates generate role-tailored questions and structured feedback.",
     longDescription:
-      "ElevateAI leverages Google Gemini API alongside a Node.js, Express.js, and MongoDB backend with JWT authentication to generate role-specific technical interview questions, analyze responses, and deliver structured feedback tracks.",
+      "ElevateAI is an AI-powered interview preparation platform built on the Google Gemini API. Prompt templates generate role-tailored questions and structured feedback, backed by Express.js, MongoDB, and JWT authentication to manage users and end-to-end prep workflows.",
     liveLink: "https://elevate-ai-zeta.vercel.app/",
     githubLink: "https://github.com/Lkshayyadav/ElevateAI",
     image: "/assets/projects/elevate-ai/dashboard.png",
