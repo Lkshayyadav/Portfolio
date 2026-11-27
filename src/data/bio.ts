@@ -1,15 +1,15 @@
 /**
  * HERO, ABOUT & CLOSING BIO CONFIGURATION
- * Original Authentic Copy
+ * Updated to match current Full-Stack, Applied AI & Open Source profile
  */
 
-export const HERO_BIO = `I am a B.Tech Computer Science & Engineering student and Full Stack / Mobile Developer passionate about building scalable, production-ready applications.`
+export const HERO_BIO = `I am a B.Tech Computer Science & Engineering student, Full-Stack & Applied AI Developer, and Open Source Contributor (18+ merged PRs) passionate about building scalable, production-ready web, mobile, and LLM-powered applications.`
 
-export const ABOUT_BIO = `My software journey started with a deep curiosity for how complex systems operate behind the scenes. Driven by a continuous learning mindset, I am motivated by turning technical challenges into clean, resilient architectures. I love building things, learning new technologies fast, and engineering robust web and mobile applications with smooth user experiences.`
+export const ABOUT_BIO = `My software journey started with a deep curiosity for how complex systems operate behind the scenes. Driven by a continuous learning mindset, I love turning technical challenges into clean, resilient architectures—spanning Next.js web platforms, React Native mobile apps, Node.js/Express backends, and Applied AI pipelines with Google Gemini, ElevenLabs, and Sarvam AI.`
 
-export const CLOSING_BIO = `I believe software development is an evolving craft grounded in clarity, discipline, and user-focused engineering. I am committed to continuous learning and active open-source contribution, with a passion for transforming real-world problems into impactful products. I thrive in collaborative team environments and am actively seeking internship and full-time software engineering opportunities.`
+export const CLOSING_BIO = `I believe software development is an evolving craft grounded in clarity, discipline, and user-focused engineering. I am committed to continuous learning and active open-source contribution (18+ merged PRs across 10+ production repositories), and I am actively seeking Full-Stack, Mobile, and Applied AI engineering opportunities.`
 
-export const HERO_TITLE = "Full-Stack Developer • Mobile App Engineer • Open Source"
+export const HERO_TITLE = "Full-Stack Developer • Applied AI & Mobile Engineer • Open Source"
 export const BANNER_QUOTE = "Build things that matter. Ship things that work."
 export const CTA_QUOTE = "Man is made by his belief. As he believes, so he is."
 export const CTA_QUOTE_AUTHOR = "— Bhagavad Gita"

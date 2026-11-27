@@ -4,6 +4,26 @@ export const aboutData = {
   bio: ABOUT_BIO,
   skills: [
     {
+      name: "TypeScript",
+      icon: "/tech-icons/typescript.svg",
+    },
+    {
+      name: "JavaScript",
+      icon: "/tech-icons/javascript.svg",
+    },
+    {
+      name: "Python",
+      icon: "/tech-icons/python.svg",
+    },
+    {
+      name: "React.js",
+      icon: "/tech-icons/react.svg",
+    },
+    {
+      name: "Next.js",
+      icon: "/tech-icons/nextjs.svg",
+    },
+    {
       name: "React Native",
       icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
     },
@@ -12,16 +32,12 @@ export const aboutData = {
       icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg",
     },
     {
-      name: "TypeScript",
-      icon: "/tech-icons/typescript.svg",
+      name: "Tailwind CSS",
+      icon: "/tech-icons/tailwind.svg",
     },
     {
-      name: "Next.js",
-      icon: "/tech-icons/nextjs.svg",
-    },
-    {
-      name: "React.js",
-      icon: "/tech-icons/react.svg",
+      name: "Redux Toolkit",
+      icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg",
     },
     {
       name: "Node.js",
@@ -30,6 +46,18 @@ export const aboutData = {
     {
       name: "Express.js",
       icon: "/tech-icons/express.svg",
+    },
+    {
+      name: "Fastify",
+      icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastify/fastify-original.svg",
+    },
+    {
+      name: "GraphQL",
+      icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg",
+    },
+    {
+      name: "Google Gemini AI",
+      icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg",
     },
     {
       name: "PostgreSQL",
@@ -42,6 +70,22 @@ export const aboutData = {
     {
       name: "Supabase",
       icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg",
+    },
+    {
+      name: "Prisma ORM",
+      icon: "/tech-icons/prisma.svg",
+    },
+    {
+      name: "Redis",
+      icon: "/tech-icons/redis.svg",
+    },
+    {
+      name: "Docker",
+      icon: "/tech-icons/docker.svg",
+    },
+    {
+      name: "GitHub Actions",
+      icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg",
     },
     {
       name: "Strapi CMS",
@@ -60,18 +104,6 @@ export const aboutData = {
       icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg",
     },
     {
-      name: "Prisma ORM",
-      icon: "/tech-icons/prisma.svg",
-    },
-    {
-      name: "Redis",
-      icon: "/tech-icons/redis.svg",
-    },
-    {
-      name: "Docker",
-      icon: "/tech-icons/docker.svg",
-    },
-    {
       name: "Git",
       icon: "/tech-icons/Git.svg",
     },
@@ -82,10 +114,6 @@ export const aboutData = {
     {
       name: "Vercel",
       icon: "/tech-icons/vercel.svg",
-    },
-    {
-      name: "Render",
-      icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/render/render-original.svg",
     },
   ],
 }

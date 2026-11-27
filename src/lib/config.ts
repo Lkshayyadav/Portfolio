@@ -30,7 +30,7 @@ export const PERSONAL = {
     }
     return age;
   },
-  title: "React Native & Full-Stack Developer • Backend Engineer",
+  title: "Full-Stack Developer • Applied AI & Mobile Engineer",
   location: "Alwar, Rajasthan, India",
   email: "lakshayyadav1010@gmail.com",
   phone: "+91 8824605971",
@@ -45,7 +45,7 @@ export const PERSONAL = {
   ctaUrl: CTA_URL,
   ctaPreText: CTA_PRE_TEXT,
   metaDescription:
-    "Portfolio of Lakshay Yadav — React Native & Full-Stack Developer, Backend Engineer, and Open Source Contributor. Building production-grade web and mobile applications.",
+    "Portfolio of Lakshay Yadav — Full-Stack, Applied AI & React Native Developer, and Open Source Contributor (18+ merged PRs). Building production-grade web, mobile, and LLM-powered applications.",
   domain: "https://lakshayyadav.dev",
   githubUsername: "Lkshayyadav",
   profileImage: "/assets/images/profile/profile.jpg",
@@ -64,36 +64,43 @@ export const SOCIALS = socialsData
 
 export const TYPING_WORDS = [
   "Full-Stack & Mobile Engineer",
+  "Applied AI & LLM Engineer",
   "React Native & Next.js Architect",
-  "Real-Time Systems & WebSockets",
-  "Backend & Distributed APIs",
+  "Open Source Contributor (18+ PRs)",
 ]
 
 // ─── Tech Stack Marquee ───────────────────────────────────────────────────────
 
 export const TECH_STACK = [
-  // Mobile
+  // Mobile & Frontend
   { name: "React Native", category: "mobile", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" },
   { name: "Expo", category: "mobile", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" },
-  
-  // Languages
-  { name: "TypeScript", category: "language", icon: "/tech-icons/typescript.svg" },
-  { name: "JavaScript", category: "language", icon: "/tech-icons/javascript.svg" },
-  { name: "C++", category: "language", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" },
-  
-  // Frontend
   { name: "React.js", category: "framework", icon: "/tech-icons/react.svg" },
   { name: "Next.js", category: "framework", icon: "/tech-icons/nextjs.svg" },
   { name: "Tailwind CSS", category: "framework", icon: "/tech-icons/tailwind.svg" },
+  { name: "Redux Toolkit", category: "framework", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" },
+
+  // Languages
+  { name: "TypeScript", category: "language", icon: "/tech-icons/typescript.svg" },
+  { name: "JavaScript", category: "language", icon: "/tech-icons/javascript.svg" },
+  { name: "Python", category: "language", icon: "/tech-icons/python.svg" },
+  { name: "C++", category: "language", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" },
   { name: "HTML5", category: "frontend", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" },
   { name: "CSS3", category: "frontend", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" },
-  
+
+  // AI & Voice
+  { name: "Google Gemini API", category: "ai", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" },
+  { name: "ElevenLabs", category: "ai", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" },
+  { name: "Sarvam AI", category: "ai", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" },
+
   // Backend & Real-time
   { name: "Node.js", category: "framework", icon: "/tech-icons/nodejs.svg" },
   { name: "Express.js", category: "framework", icon: "/tech-icons/express.svg" },
+  { name: "Fastify", category: "framework", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastify/fastify-original.svg" },
+  { name: "GraphQL", category: "backend", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" },
   { name: "WebSockets", category: "concept", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg" },
   { name: "REST APIs", category: "backend", icon: "/tech-icons/fastapi.svg" },
-  
+
   // Databases & Headless
   { name: "PostgreSQL", category: "database", icon: "/tech-icons/postgresql.svg" },
   { name: "MongoDB", category: "database", icon: "/tech-icons/mongodb.svg" },
@@ -102,11 +109,12 @@ export const TECH_STACK = [
   { name: "Prisma ORM", category: "framework", icon: "/tech-icons/prisma.svg" },
   { name: "Redis", category: "database", icon: "/tech-icons/redis.svg" },
 
-  // Production Tools & Telemetry
+  // Production Tools & Infra
   { name: "PostHog", category: "tool", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" },
   { name: "Metabase", category: "tool", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" },
   { name: "OneSignal", category: "tool", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg" },
   { name: "Docker", category: "tool", icon: "/tech-icons/docker.svg" },
+  { name: "GitHub Actions", category: "tool", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" },
   { name: "Git", category: "tool", icon: "/tech-icons/Git.svg" },
   { name: "GitHub", category: "tool", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" },
   { name: "Postman", category: "tool", icon: "https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" },
@@ -133,28 +141,40 @@ export interface ExperienceItem {
 export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "Validd",
-    position: "React Native / Full Stack Developer Intern",
-    duration: "Jun 2026 – Present",
+    position: "Full Stack & React Native Developer Intern",
+    duration: "Jun 2026 – Nov 2026",
     description:
-      "Contributed to a production fintech mobile application built with React Native, Expo, TypeScript, Supabase, and REST APIs, working across frontend and backend services.",
+      "Engineered production features across React Native (Expo) mobile, Next.js web, and internal CRM portals for a live fintech platform, integrating AI voice-search, LLM pipelines, and real-time analytics.",
     achievements: [
-      "Contributed to a production fintech mobile application built with React Native, Expo, TypeScript, Supabase, and REST APIs, working across frontend and backend services.",
-      "Worked on mobile features involving push notifications and deep linking using OneSignal, including debugging notification payloads and navigation flows.",
-      "Utilized production tools including Strapi CMS, PostHog product analytics, Metabase BI dashboards, and Supabase for real-time application pipelines.",
-      "Investigated and resolved application issues across multiple Git repositories, collaborating with engineers to debug production issues and validate fixes.",
-      "Worked with authentication, API integrations, Supabase, AsyncStorage, and real-time application flows while following existing code architecture and development practices.",
+      "Developed React Native (Expo) mobile and Next.js web features using TypeScript and Supabase across live user and admin applications.",
+      "Integrated OneSignal push notifications and deep-link navigation to power notification-driven user journeys between admin and mobile apps.",
+      "Built voice-search workflows using ElevenLabs and Sarvam AI alongside LLM-powered chatbot query pipelines in Node.js and Express.js.",
+      "Implemented PostHog event tracking, Metabase BI dashboards, and Strapi headless CMS while shipping secure JWT/RBAC REST APIs across 5+ Git repositories via CI/CD.",
     ],
     logoUrl: "/assets/images/experience/validd.png",
+  },
+  {
+    company: "Open Source Software Contributions",
+    position: "Contributor — 18 Merged PRs across 10+ Production Repositories",
+    duration: "GitHub",
+    description:
+      "Contributed TypeScript, Node.js/Express, React/Next.js, and React Native (Expo) fixes, API security hardening, and automated test coverage across 10+ active open-source repositories.",
+    achievements: [
+      "Shipped TypeScript/Node.js backend fixes in Divinity-Labs/Lens, adding strict data-source filtering and stale-price fallbacks across pricing pipelines.",
+      "Hardened REST API security and input validation across Node.js/Express services (Konfirm-xyz, GateDelay, Agrocylo-Global): password re-authentication, JWT/OAuth token verification, and fail-closed env checks.",
+      "Built TypeScript SDK utilities, schema validation, and wildcard event filtering (stellarlens, Agora-Events) alongside React/Next.js form and API validation.",
+      "Refactored React Native (Expo) UI components (veil) to support dynamic light and dark themes across mobile modal sheets.",
+    ],
+    href: "https://github.com/Lkshayyadav",
   },
   {
     company: "Prodigy InfoTech",
     position: "Web Development Intern",
     duration: "Jul 2025 – Aug 2025",
-    description: "Built responsive web applications using HTML, CSS, JavaScript, and React through hands-on project development.",
+    description: "Built 4+ responsive web applications using React.js, JavaScript (ES6+), HTML5, and CSS3.",
     achievements: [
-      "Built responsive web applications using HTML, CSS, JavaScript, and React through hands-on project development.",
-      "Developed projects including a Weather Application, Stopwatch, Interactive Navigation Menu, and Tic-Tac-Toe Game.",
-      "Integrated REST APIs, implemented responsive UI components, and used Git/GitHub throughout the development workflow.",
+      "Built 4+ responsive web applications using React.js, JavaScript (ES6+), HTML5, and CSS3.",
+      "Integrated third-party REST APIs with asynchronous data handling, loading skeletons, and graceful error handling.",
     ],
     href: "https://www.linkedin.com/company/prodigy-infotech/",
     logoUrl: "/assets/images/experience/prodigy.png",
@@ -180,13 +200,34 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: "elevate-ai",
+    title: "ElevateAI — AI-Powered Interview Preparation Platform",
+    description:
+      "Built an AI-powered interview preparation platform integrating Google Gemini API to generate tailored interview questions and structured candidate feedback.",
+    longDescription:
+      "ElevateAI leverages Google Gemini API alongside a Node.js, Express.js, and MongoDB backend with JWT authentication to generate role-specific technical interview questions, analyze responses, and deliver structured feedback tracks.",
+    liveLink: "https://elevate-ai-zeta.vercel.app/",
+    githubLink: "https://github.com/Lkshayyadav/ElevateAI",
+    image: "/assets/projects/elevate-ai/dashboard.png",
+    screenshots: ["/assets/projects/elevate-ai/dashboard.png"],
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Google Gemini API"],
+    date: "2026",
+    status: "Completed",
+    features: [
+      "AI-driven interview question generation via Google Gemini API",
+      "Structured feedback & targeted technical review tracks",
+      "Express.js & MongoDB REST APIs for interview workflows",
+      "Secure JWT authentication & user session management",
+    ],
+  },
+  {
     id: "cex",
     title: "CEX — Centralized Crypto Exchange (Web & Mobile App)",
     description:
       "Full-stack centralized cryptocurrency exchange with a React web client and React Native mobile application, featuring real-time matching engine, live order books, and portfolio tracking.",
     longDescription: `CEX is an institutional-grade cryptocurrency exchange ecosystem consisting of an in-memory matching engine, a Next.js web trading terminal, and a React Native mobile application.
 Features dual-stream real-time market feeds (Binance Spot WebSocket stream for 10 global assets + internal low-latency matching engine WebSocket), 8-timeframe TradingView interactive charts, zero-slippage instant swaps, and atomic ledger persistence with PostgreSQL and Redis.`,
-    liveLink: "https://github.com/Lkshayyadav/CEX",
+    liveLink: "https://cex-frontend-gamma.vercel.app/",
     githubLink: "https://github.com/Lkshayyadav/CEX",
     image: "/assets/projects/cex/dashboard.png",
     screenshots: ["/assets/projects/cex/dashboard.png"],
@@ -209,11 +250,11 @@ Features dual-stream real-time market feeds (Binance Spot WebSocket stream for 1
       "Full-stack SaaS job application tracker extended into a React Native mobile application with Kanban workflows, analytics, search, filtering, and personalized dashboards.",
     longDescription:
       "JobTrack empowers developers and job seekers to organize their career pipeline across Web and Mobile with shared REST APIs, JWT authentication, push notifications, interview reminders, Kanban board management, and platform analytics.",
-    liveLink: "https://github.com/Lkshayyadav/JOB-TRACKER",
+    liveLink: "https://job-tracker-eight-neon.vercel.app/",
     githubLink: "https://github.com/Lkshayyadav/JOB-TRACKER",
     image: "/assets/projects/job-tracker/dashboard.png",
     screenshots: ["/assets/projects/job-tracker/dashboard.png"],
-    tags: ["React Native", "Expo", "TypeScript", "Node.js", "Express.js", "MongoDB", "REST APIs"],
+    tags: ["Next.js", "React Native", "Expo", "TypeScript", "Node.js", "Express.js", "MongoDB", "REST APIs"],
     date: "2026",
     status: "Completed",
     features: [
@@ -231,7 +272,7 @@ Features dual-stream real-time market feeds (Binance Spot WebSocket stream for 1
       "A premium modern SaaS workspace to store YouTube videos, GitHub repos, Twitter threads, & PDFs in one unified hub.",
     longDescription:
       "Brainly is a premium, modern SaaS workspace built for productivity. Safely store resources, articles, notes, and media to retrieve them instantly with live website snapshots, Notion-style tags, and collapsible custom collections.",
-    liveLink: "https://github.com/Lkshayyadav/Second-brain",
+    liveLink: "https://second-brain-hazel-nu.vercel.app/",
     githubLink: "https://github.com/Lkshayyadav/Second-brain",
     image: "/assets/projects/brainly/dashboard.png",
     screenshots: ["/assets/projects/brainly/dashboard.png"],
@@ -243,27 +284,6 @@ Features dual-stream real-time market feeds (Binance Spot WebSocket stream for 1
       "Keep notes and documents organized with Notion-style tags",
       "Instant visual previews with live website snapshots",
       "Estimate reading time automatically & search across collections",
-    ],
-  },
-  {
-    id: "elevate-ai",
-    title: "ElevateAI — Recruitment & Interview Platform",
-    description:
-      "Prepare Smarter. Interview Better. An intelligent framework that breaks down targeted job specifications, cross-references engineering stack, and creates review tracks.",
-    longDescription:
-      "ElevateAI leverages modern LLMs to assist candidates and developers with interview preparation, automated job spec analysis, and structured review tracks.",
-    liveLink: "https://github.com/Lkshayyadav/ElevateAI",
-    githubLink: "https://github.com/Lkshayyadav/ElevateAI",
-    image: "/assets/projects/elevate-ai/dashboard.png",
-    screenshots: ["/assets/projects/elevate-ai/dashboard.png"],
-    tags: ["Next.js", "TypeScript", "OpenAI API", "Tailwind CSS"],
-    date: "2026",
-    status: "Completed",
-    features: [
-      "Job spec analysis & engineering stack breakdown",
-      "Targeted technical review tracks",
-      "Interactive practice interview flow",
-      "Custom AI prompts & candidate scoring",
     ],
   },
   {
